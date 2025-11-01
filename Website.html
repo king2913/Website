@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Company Showcase</title>
+    <style>
+        /* Global Styles & Background (Blue, White, Green Gradient) */
+        body {
+            /* Blue, White, and Green Gradient Background */
+            background: linear-gradient(135deg, #1e90ff, #ffffff, #3cb371); 
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+
+        /* 1. GIF Container (Top, Stretched) */
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* Maintains the 16:9 aspect ratio height */
+            overflow: hidden;
+            
+            /* === GIF BACKGROUND STYLES === */
+            /* 🚨 ACTION 1: REPLACE 'your-background.gif' with your GIF file name */
+            background-image: url('Video Project.gif'); 
+            background-size: cover; /* Stretches the image to cover the area */
+            background-position: center center; /* Centers the image */
+            background-repeat: no-repeat; 
+            /* ============================== */
+        }
+        
+        /* 2. Logo Overlay (CRITICAL: REMOVED WHITE BACKGROUND) */
+        .logo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); 
+            z-index: 10; 
+            
+            /* === SEAMLESS STYLES (No white box) === */
+            padding: 0; 
+            background: none; 
+            box-shadow: none; 
+            /* ======================================= */
+            
+            text-align: center;
+        }
+
+        /* 3. Company Name Style (Set to White for Contrast) */
+        .logo .company-name {
+            color: #000000; /* White text for contrast over the GIF */
+            font-size: 2.2em; 
+            font-weight: 800;
+            margin: 0 0 5px 0; 
+            text-transform: uppercase; 
+            letter-spacing: 3px; 
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Shadow helps it stand out */
+        }
+
+        /* 4. Logo Image Style */
+        .logo img {
+            max-width: 120px; 
+            height: auto;
+            margin: 0 auto;
+            display: block; 
+            /* If the PNG file has transparency, the GIF will show through here */
+        }
+        
+        /* 5. Partners Section */
+        .partners-section {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #f7f7f7  #1e90ff; 
+            border-top: 4px solid #3cb3af; 
+        }
+        
+        .partners-section h2 {
+            color: #1e90ff; 
+            margin-bottom: 30px;
+        }
+
+        .partner-logos {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .partner-logos img {
+            max-height: 100px; 
+            opacity: 0.7;
+            transition: opacity 0.3s;
+        }
+        
+        /* 6. Our Company Section (What We Do) */
+        .about-company-section {
+            padding: 80px 5%; 
+            background-color: #fff #1e90ff; 
+            text-align: center;
+        }
+
+        .about-company-section h2 {
+            color: #3cb3af; 
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .mission-vision {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            gap: 40px;
+            text-align: left;
+            margin-top: 40px;
+            flex-wrap: wrap; 
+        }
+
+        .mission-vision div {
+            flex: 1;
+            min-width: 300px; 
+            padding: 20px;
+            border-left: 3px solid #1e90ff; 
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+
+        .mission-vision h3 {
+            color: #1e90ff;
+            margin-top: 0;
+        }
+
+
+        /* 7. Our Members Section (The Team) */
+        .team-section {
+            padding: 80px 5%;
+            text-align: center;
+            background-color:#e6f7ff #1e90ff  ; 
+        }
+        
+        .team-section h2 {
+            color: #1e90ff; 
+            font-size: 2.5em;
+            margin-bottom: 50px;
+        }
+
+        .team-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .team-member {
+            width: 250px;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .team-member img {
+            width: 100%;
+            height: auto;
+            border-radius: 50%; 
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 4px solid #3cb371; 
+        }
+
+        .team-member h4 {
+            margin: 0 0 5px 0;
+            color: #1e90ff;
+        }
+
+        .team-member p {
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mission-vision {
+                flex-direction: column;
+            }
+            .logo .company-name {
+                font-size: 1.5em; /* Smaller name on small screens */
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="video-container">
+        <div class="logo">
+            <h1 class="company-name">SHUBHI AGRO & FISHERIES </h1> 
+            
+            <img src="fish.png" alt="Company Logo">
+        </div>
+    </div>
+
+    <div class="partners-section">
+        <h2>Whom are we partnered with?</h2>
+        
+        <div class="partner-logos">
+            <img src="patner.jpg" alt="Partner 1">
+        </div>
+    </div>
+
+
+
+
+    <div class="about-company-section">
+        <h2>Our Story & Mission</h2>
+        <p>We are a forward-thinking company dedicated to providing innovative solutions. This is the why behind everything we create.</p>
+        
+        <div class="mission-vision">
+            <div>
+                <h3>Our Mission</h3>
+                <p>To provide cutting-edge solutions that drive efficiency for our clients while maintaining the highest standards of quality, ethical practice, and sustainability for farmers and aqua culture people.</p>
+            </div>
+            <div>
+                <h3>What We Do</h3>
+                <p>We specialize in Quality Seeds,Quality Feeds,Quality Services and Solutions,Feasibility Study,Site Selection & Devlopment of projects. Our unique approach guarantees measurable growth and client success.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="team-section">
+        <h2>Meet Our Members</h2>
+        <div class="team-grid">
+            
+            <div class="team-member">
+                <img src="rm.jpg" alt="Deepshikha">
+                <h4>Deepshikha</h4>
+                <p>Founder & Director</p>
+                <p>The visionary leader guiding our strategy and culture. Deepshikha is committed to making Services accessible for everyone.</p>
+            </div>
+            
+            <div class="team-member">
+                <img src="rr.jpg" alt="Ramesh Tiwari">
+                <h4>Ramesh Tiwari</h4>
+                <p>Consultant</p>
+                <p>Ramesh ensures smooth execution of all projects, focusing on building scalable and robust platforms to provide solutions.</p>
+            </div>
+
+            <div class="team-member">
+                <img src="rb.png" alt="Desh Deepak">
+                <h4>Desh Deepak</h4>
+                <p>Director of Marketing</p>
+                <p>Drives brand growth and connects us with the right clients in India and Provides the Services on time. Maria loves a good challenge.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
